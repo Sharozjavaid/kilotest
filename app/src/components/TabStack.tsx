@@ -3,7 +3,7 @@ import { Stack } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { fontFamily } from '@/ui/tokens';
 import { themeFor, useSystemScheme } from '@/ui/theme';
-import { hasLiquidGlass } from '@/ui/glass';
+import { hasLiquidGlass } from '@/ui/glassAppearance';
 import { useToastInset } from '@/ui/Toast';
 import { UploadAccessory, useHasActiveUploads } from '@/ui/UploadAccessory';
 

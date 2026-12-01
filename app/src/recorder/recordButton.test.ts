@@ -1,4 +1,4 @@
-import { phaseHaptic, recordButtonState, recordMarkShape, teleprompterOffset, RECORD_INNER, RECORD_SQUARE, RECORD_SQUARE_RADIUS } from './recordButton';
+import { phaseHaptic, recordButtonState, recordMarkShape, teleprompterOffset, RECORD_INNER, RECORD_SQUARE, RECORD_SQUARE_RADIUS } from './recordButtonState';
 
 describe('record button', () => {
   it('says what it does and morphs while recording', () => {

@@ -10,7 +10,7 @@ import type { CaptureInfo, RecorderCameraHandle } from '@/recorder/camera/types'
 import { fpsLabel, isFullQuality, resolutionLabel } from '@/recorder/camera/capture';
 import { addTake, canFinish, deleteTake, jumpTo, keepTake, keptCount, lineLabel, progressSegments, setPrefs, setStage, takeLabel, type RecorderPrefs, type RecorderSession } from '@/recorder/session';
 import { loadRecorder, updateRecorder, useRecorder } from '@/recorder/store';
-import { phaseHaptic, type RecorderPhase } from '@/recorder/recordButton';
+import { phaseHaptic, type RecorderPhase } from '@/recorder/recordButtonState';
 import { RecordButton } from '@/recorder/RecordButton';
 import { LinePills } from '@/recorder/LinePills';
 import { Teleprompter } from '@/recorder/Teleprompter';

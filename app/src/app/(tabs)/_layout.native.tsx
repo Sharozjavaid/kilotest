@@ -2,7 +2,7 @@ import { Platform } from 'react-native';
 import { NativeTabs } from 'expo-router/native-tabs';
 import { themeFor, useSystemScheme } from '@/ui/theme';
 import { tabSymbol } from '@/ui/symbols';
-import { hasLiquidGlass } from '@/ui/glass';
+import { hasLiquidGlass } from '@/ui/glassAppearance';
 import { UploadAccessory, useHasActiveUploads } from '@/ui/UploadAccessory';
 
 /**

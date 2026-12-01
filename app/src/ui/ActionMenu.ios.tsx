@@ -1,7 +1,7 @@
 import { Button, Host, Label, Menu, Text } from '@expo/ui/swift-ui';
 import { buttonStyle, controlSize, disabled, labelStyle, tint } from '@expo/ui/swift-ui/modifiers';
 import { sfSymbolFor } from './symbols';
-import { hasLiquidGlass } from './glass';
+import { hasLiquidGlass } from './glassAppearance';
 import { size } from './tokens';
 import { useTheme } from './theme';
 import type { ActionMenuProps } from './ActionMenu.types';

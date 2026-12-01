@@ -16,7 +16,7 @@ import { ThemeScope, useColors } from '@/ui/theme';
 import { fontFamily } from '@/ui/tokens';
 import { Text } from '@/ui/type';
 import type { RecorderPrefs } from './session';
-import { teleprompterOffset } from './recordButton';
+import { teleprompterOffset } from './recordButtonState';
 
 /** Teleprompter type sizes (brief 4.14: 24, 28 or 34 for the current line; next line 17). */
 export const TEXT_SIZES: Record<RecorderPrefs['textSize'], { line: number; next: number }> = {

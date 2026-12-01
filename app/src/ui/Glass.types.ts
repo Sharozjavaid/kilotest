@@ -1,5 +1,5 @@
 import type { ViewProps } from 'react-native';
-import type { GlassKind } from './glass';
+import type { GlassKind } from './glassAppearance';
 import type { Appearance } from './theme';
 
 export interface GlassProps extends ViewProps {

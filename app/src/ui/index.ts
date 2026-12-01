@@ -27,7 +27,7 @@ export {
   type Appearance,
 } from './theme';
 export { Glass, GlassGroup, type GlassProps, type GlassGroupProps } from './Glass';
-export { hasLiquidGlass, glassModeFor, glassKinds, type GlassKind, type GlassMode } from './glass';
+export { hasLiquidGlass, glassModeFor, glassKinds, type GlassKind, type GlassMode } from './glassAppearance';
 export { SymbolIcon, type SymbolIconProps } from './SymbolIcon';
 export { SF_SYMBOLS, sfSymbolFor, tabSymbol } from './symbols';
 export { PressableScale, type PressableScaleProps } from './PressableScale';

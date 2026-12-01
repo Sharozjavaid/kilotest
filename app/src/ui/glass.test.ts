@@ -1,5 +1,5 @@
 import { Platform } from 'react-native';
-import { glassFallback, glassKinds, glassModeFor, hasLiquidGlass, resetGlassCache } from './glass';
+import { glassFallback, glassKinds, glassModeFor, hasLiquidGlass, resetGlassCache } from './glassAppearance';
 
 jest.mock('expo-glass-effect', () => ({ isLiquidGlassAvailable: jest.fn(() => true), isGlassEffectAPIAvailable: jest.fn(() => true) }));
 // eslint-disable-next-line @typescript-eslint/no-require-imports

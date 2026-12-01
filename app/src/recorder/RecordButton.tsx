@@ -6,7 +6,7 @@ import { SymbolIcon } from '@/ui/SymbolIcon';
 import { prefersReducedMotion } from '@/ui/a11y';
 import { springs } from '@/ui/motionPresets';
 import { useColors } from '@/ui/theme';
-import { RECORD_INNER, RECORD_OUTER, recordButtonState, recordMarkShape, type RecorderPhase } from './recordButton';
+import { RECORD_INNER, RECORD_OUTER, recordButtonState, recordMarkShape, type RecorderPhase } from './recordButtonState';
 
 /**
  * The 76pt record button (design brief 4.14): a 4pt white ring around a 62pt `record` circle

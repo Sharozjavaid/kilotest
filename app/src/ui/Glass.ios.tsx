@@ -2,7 +2,7 @@ import { StyleSheet, View, type ViewStyle } from 'react-native';
 import { GlassContainer, GlassView } from 'expo-glass-effect';
 import { BlurView } from 'expo-blur';
 import { useReducedTransparency } from './a11y';
-import { glassFallback, glassKinds, glassModeFor, hasLiquidGlass } from './glass';
+import { glassFallback, glassKinds, glassModeFor, hasLiquidGlass } from './glassAppearance';
 import { useTheme } from './theme';
 import type { GlassGroupProps, GlassProps } from './Glass.types';
 

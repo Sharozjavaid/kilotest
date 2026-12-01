@@ -1,6 +1,6 @@
 import { Platform, StyleSheet, View, type ViewStyle } from 'react-native';
 import { useReducedTransparency } from './a11y';
-import { glassFallback, glassKinds, glassModeFor } from './glass';
+import { glassFallback, glassKinds, glassModeFor } from './glassAppearance';
 import { useTheme } from './theme';
 import type { GlassGroupProps, GlassProps } from './Glass.types';
 
